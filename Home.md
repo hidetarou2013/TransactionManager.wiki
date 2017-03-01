@@ -5,6 +5,13 @@ Welcome to the TransactionManager wiki!
 ## mvn clean install
 
 ```
+[vagrant@localhost ~]$ docker-enter j8t8m3_broadleaf
+root@bb59acf21c91:/# cd /work/angular2/TransactionManager
+root@bb59acf21c91:/work/angular2/TransactionManager# pwd
+/work/angular2/TransactionManager
+```
+
+```
 [INFO] --- frontend-maven-plugin:1.0:npm (npm build) @ transactionManager ---
 [INFO] Running 'npm run build' in /work/angular2/TransactionManager/angular
 [INFO]
