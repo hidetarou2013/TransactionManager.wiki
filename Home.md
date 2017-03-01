@@ -145,3 +145,16 @@ Empty set (0.00 sec)
 mysql>
 
 ```
+
+## DDL for MySQL
+
+```
+DROP TABLE IF EXISTS Category;
+-- Category
+CREATE TABLE Category
+(
+	categoryID int NOT NULL AUTO_INCREMENT COMMENT 'categoryID',
+	name varchar(50) NOT NULL COMMENT 'name',
+	PRIMARY KEY (categoryID)
+) COMMENT = 'Category';
+```
