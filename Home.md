@@ -157,4 +157,23 @@ CREATE TABLE Category
 	name varchar(50) NOT NULL COMMENT 'name',
 	PRIMARY KEY (categoryID)
 ) COMMENT = 'Category';
+
+DROP TABLE IF EXISTS Transaction;
+-- Transaction
+CREATE TABLE Transaction
+(
+	transactionID int NOT NULL AUTO_INCREMENT COMMENT 'transactionID',
+	item varchar(50) NOT NULL COMMENT 'item',
+	price decimal(10,0) NOT NULL COMMENT 'price',
+	categoryID int NOT NULL COMMENT 'categoryID',
+	date datetime NOT NULL COMMENT 'date',
+	PRIMARY KEY (transactionID)
+) COMMENT = 'Transaction';
+
+ALTER TABLE Transaction
+	ADD FOREIGN KEY (categoryID)
+	REFERENCES Category (categoryID)
+	ON UPDATE RESTRICT
+	ON DELETE RESTRICT
+;
 ```
