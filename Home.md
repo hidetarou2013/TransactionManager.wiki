@@ -177,3 +177,8 @@ ALTER TABLE Transaction
 	ON DELETE RESTRICT
 ;
 ```
+
+## A5M2にてデータ投入
+
+それでも、curl で取得できない。同じエラー：４０４
+なぜ？
