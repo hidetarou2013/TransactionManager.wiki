@@ -138,6 +138,7 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 そもそもテーブル自動作成されていない。
 
 ```
+mysql> use test1;
 mysql> show tables;
 Empty set (0.00 sec)
 
