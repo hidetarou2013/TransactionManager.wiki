@@ -80,3 +80,24 @@ root@bb59acf21c91:/work/angular2/TransactionManager# pwd
 [ERROR] npm ERR!     /work/angular2/TransactionManager/angular/npm-debug.log
 
 ```
+
+Windows 7 64bit 環境ではビルド成功する。
+
+## curl Test
+
++ curl http://localhost:8080/transactionManager/api/categories -i -X GET
+
+```
+$ curl http://localhost:8080/transactionManager/api/categories -i -X GET
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100  1085  100  1085    0     0  67812      0 --:--:-- --:--:-- --:--:-- 1059kHTTP/1.1 404 Not Found
+Server: Apache-Coyote/1.1
+Content-Type: text/html;charset=utf-8
+Content-Language: ja
+Content-Length: 1085
+Date: Wed, 01 Mar 2017 02:24:55 GMT
+
+<!DOCTYPE html><html><head><title>Apache Tomcat/8.0.32 - Error report</title><style type="text/css">H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}.line {height: 1px; background-color: #525D76; border: none;}</style> </head><body><h1>HTTPステータス 404 - /transactionManager/api/categories</h1><div class="line"></div><p><b>type</b> ステータスレポート</p><p><b>メッセージ</b> <u>/transactionManager/api/categories</u></p><p><b>説明</b> <u>The requested resource is not available.</u></p><hr class="line"><h3>Apache Tomcat/8.0.32</h3></body></html>
+
+```
