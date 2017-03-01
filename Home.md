@@ -1,5 +1,43 @@
 Welcome to the TransactionManager wiki!
 
+# 準備
+
+## DockerでMySQLサーバ準備する
+
+```
+  docker create --name mysql_test1_storage hidetarou2013/mysql-storage
+  docker run --volumes-from mysql_test1_storage --name mysql_test1 -p 13306:3306 -e MYSQL_ROOT_PASSWORD=mysqladmin -e MYSQL_USER=kenshuu -e MYSQL_PASSWORD=kenshuu -e MYSQL_DATABASE=test1 -d hidetarou2013/mysql-server:BASE
+  
+```
+
+mysql_test1
+
+これをフロント側にＮＡＰＴで出す。
+13306
+
+## GitHub
+https://github.com/hidetarou2013/TransactionManager
+
+```
+git clone git@github.com:hidetarou2013/TransactionManager.git
+```
+
+## Angular App Start
+
+```
+$ pwd
+/c/Users/maekawa/github/TransactionManager/angular
+
+maekawa@maekawa-PC MINGW64 ~/github/TransactionManager/angular (maekawa)
+$ npm start
+```
+
+## Tomcat8 Start
+
+```
+
+```
+
 # trouble
 
 ## mvn clean install
