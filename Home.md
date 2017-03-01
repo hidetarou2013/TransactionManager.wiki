@@ -87,6 +87,8 @@ Windows 7 64bit 環境ではビルド成功する。
 
 + curl http://localhost:8080/transactionManager/api/categories -i -X GET
 
+### GET:categories 
+
 ```
 $ curl http://localhost:8080/transactionManager/api/categories -i -X GET
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
@@ -100,4 +102,35 @@ Date: Wed, 01 Mar 2017 02:24:55 GMT
 
 <!DOCTYPE html><html><head><title>Apache Tomcat/8.0.32 - Error report</title><style type="text/css">H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}.line {height: 1px; background-color: #525D76; border: none;}</style> </head><body><h1>HTTPステータス 404 - /transactionManager/api/categories</h1><div class="line"></div><p><b>type</b> ステータスレポート</p><p><b>メッセージ</b> <u>/transactionManager/api/categories</u></p><p><b>説明</b> <u>The requested resource is not available.</u></p><hr class="line"><h3>Apache Tomcat/8.0.32</h3></body></html>
 
+```
+
+### POST:add-category
+
+```
+$ curl -v -H "Accept: application/json" -H "Content-type: application/json" -X POST -d '{"name":"CD"}'  http://localhost:8080/transactionManager/api/add-category
+Note: Unnecessary use of -X or --request, POST is already inferred.
+* timeout on name lookup is not supported
+*   Trying ::1...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Connected to localhost (::1) port 8080 (#0)
+> POST /transactionManager/api/add-category HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/7.49.1
+> Accept: application/json
+> Content-type: application/json
+> Content-Length: 13
+>
+} [13 bytes data]
+* upload completely sent off: 13 out of 13 bytes
+< HTTP/1.1 404 Not Found
+< Server: Apache-Coyote/1.1
+< Content-Type: text/html;charset=utf-8
+< Content-Language: ja
+< Content-Length: 1089
+< Date: Wed, 01 Mar 2017 02:48:48 GMT
+<
+{ [1089 bytes data]
+100  1102  100  1089  100    13  34031    406 --:--:-- --:--:-- --:--:-- 68062<!DOCTYPE html><html><head><title>Apache Tomcat/8.0.32 - Error report</title><style type="text/css">H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}.line {height: 1px; background-color: #525D76; border: none;}</style> </head><body><h1>HTTPステータス 404 - /transactionManager/api/add-category</h1><div class="line"></div><p><b>type</b> ステータスレポート</p><p><b>メッセージ</b> <u>/transactionManager/api/add-category</u></p><p><b>説明</b> <u>The requested resource is not available.</u></p><hr class="line"><h3>Apache Tomcat/8.0.32</h3></body></html>
+* Connection #0 to host localhost left intact
 ```
