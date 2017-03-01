@@ -134,3 +134,13 @@ Note: Unnecessary use of -X or --request, POST is already inferred.
 100  1102  100  1089  100    13  34031    406 --:--:-- --:--:-- --:--:-- 68062<!DOCTYPE html><html><head><title>Apache Tomcat/8.0.32 - Error report</title><style type="text/css">H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:16px;} H3 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:14px;} BODY {font-family:Tahoma,Arial,sans-serif;color:black;background-color:white;} B {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;} P {font-family:Tahoma,Arial,sans-serif;background:white;color:black;font-size:12px;}A {color : black;}A.name {color : black;}.line {height: 1px; background-color: #525D76; border: none;}</style> </head><body><h1>HTTPステータス 404 - /transactionManager/api/add-category</h1><div class="line"></div><p><b>type</b> ステータスレポート</p><p><b>メッセージ</b> <u>/transactionManager/api/add-category</u></p><p><b>説明</b> <u>The requested resource is not available.</u></p><hr class="line"><h3>Apache Tomcat/8.0.32</h3></body></html>
 * Connection #0 to host localhost left intact
 ```
+
+そもそもテーブル自動作成されていない。
+
+```
+mysql> show tables;
+Empty set (0.00 sec)
+
+mysql>
+
+```
